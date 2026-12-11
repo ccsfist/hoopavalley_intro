@@ -1,4 +1,4 @@
-# hoopavalley
+# hoopavalley_intro
 Hoopa Valley Tribe sliders
 
 ## Embedding the Streamlit display
