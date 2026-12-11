@@ -1,5 +1,7 @@
 # Exercise 1: HVTstorm--Learning from Experts and the Community
 
+As we prepare for this training session, participate in this preliminary texting game. When we gather next week, we will learn how this kind of technology can help all parties feel prepared and safe going into the winter storm season.
+
 This simulation is an example of gathering lived storm experiences from both residents and responders to identify real-world case studies and community needs to inform disaster preparedness and response
 
 In this example, we ask two broad groups for their very different perspectives, community members who are served, and the teams that work to serve the community.
@@ -12,7 +14,5 @@ To start the activity, send
 ## **HVTstorm** by text or WhatsApp to **+1 (646) 217-0881**
 
 To end the activity at any time send **#bye**
-
-What are the key things that are important to address?
 
 <div id="slide-config" data-type="start"> </div>
