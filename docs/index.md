@@ -1,25 +1,20 @@
-# Two-Way Communication & Readiness 
+# NCDP Background, Intro to Event
 
-<img src="HoopaFireDepartment.jpg" alt="Hoopa Fire" style="width:300px;">
-
-## We focus now on the Winter Storm season, Fire is next!
+## Two-Way Communications Training: December 17th, 2026 at 2 pm
 
 **Hoopa Valley Tribe • Columbia NCDP • Tribal Resilience Initiative**
 
-The initiative is a:
+Next week, December 17th, 2026, at 2 pm the Hoopa Valley Tribe and the National Center for Disaster Preparedness will be hosting a Two-Way Communications training with a focus on the Emergency Preparedness for the Winter Storm season.
 
-- Co-designing sovereign text simulations for Hoopa Valley and neighboring Tribal Nations.
-- Twilio.org & Open-source tools built with Columbia University, National Center for Disaster Preparedness (NCDP) & Eugene Wu Lab (NSF Grant #2103794).
+## Why This Matters
 
-The project strengthens community readiness before severe winter weather strikes.
+Tribal Nations experience disproportionate impacts from disasters such as wildfires, flooding, and severe storms. Co-designing new forms of preparedness technology and putting it into the hands of Tribal Nations is one way we can strengthen national preparedness and support the communities facing the hardest impacts from disasters.
 
-## Foundation & Governance
+## About This Click-Through
 
-The project's foundation and governance are built on:
+This preliminary click-through is meant to introduce you to Two Way Communication as a tool and resource and start thinking about how we can advance and build this tool in the training for your community’s needs.
 
-- **Tribal Data Ownership**: ensuring that Tribes maintain full control over data storage, access, and deletion.
-- **Open-Source Codebase**: the platform uses an open-source codebase that is publicly adaptable via columbia-desdr.github.io.
-- **Co-Design Team**: Led through a close co-design partnership with Dan Osgood and RobRoy from Hoopa Valley Tribe.
+**Read more:** [Risk Communication Approaches to Tribal Nations (PDF)](https://ncdp.columbia.edu/wp-content/uploads/2026/01/Risk-Communication-Approaches-to-Tribal-Nations_Twilio_NCDP.pdf)
 
 
-<div id="slide-config" data-type="start" data-next="../thecommunicationshift/"> </div>
+<div id="slide-config" data-type="start" data-next="twowaycommunication/"> </div>

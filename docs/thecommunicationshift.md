@@ -24,4 +24,4 @@ Emergency planning in Hoopa Valley must account for steep canyon geography and w
 - **Extended power loss:** Multi-day PG&E outages threaten home heating and critical medical oxygen devices.
 - **Rural addressing:** Many households rely on local landmarks and mile markers rather than standard street addresses.
 
-<div id="slide-config" data-type="start" data-next="../interactiveexercises/"> </div>
+<div id="slide-config" data-type="start" data-next="../interactiveexercises_HVTstorm_1/"> </div>

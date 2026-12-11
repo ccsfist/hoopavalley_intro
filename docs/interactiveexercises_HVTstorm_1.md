@@ -13,6 +13,6 @@ To start the activity, send
 
 To end the activity at any time send **#bye**
 
-On the next page, you can see results from this exercise.  What are the key things that are important to address?
+What are the key things that are important to address?
 
-<div id="slide-config" data-type="start" data-next="../interactiveexercises_HVTstorm_2/"> </div>
+<div id="slide-config" data-type="start"> </div>
