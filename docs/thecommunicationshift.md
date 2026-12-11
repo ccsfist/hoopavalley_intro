@@ -4,7 +4,7 @@ You may be familiar with emergency broadcast information that sends widespread o
 
 We hope to shift the focus from broadcasting orders to listening by using thoughtful two-way SMS structured conversations that might be focused enough to work with limited cell signal
 
-We want to discuss with you how you might be able to unlock opportunities using two way disaster communications.
+**We want to discuss with you how you might be able to unlock opportunities using two way disaster communications.**
 
 | One-Way Alerts (Already Exist) | Two-Way SMS (New Opportunity) |
 | :--- | :--- |
